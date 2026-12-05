@@ -1,0 +1,1089 @@
+{
+  "name": "3rabi عربي",
+  "version": "1.0.0",
+  "description": "مستودع 3rabi عربي لإضافات Nuvio — نسخة Nuvio من مستودع CloudStream الشهير، بنفس المواقع والإضافات.",
+  "author": "Abodabodd",
+  "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icon.png",
+  "scrapers": [
+    {
+      "id": "3isk",
+      "name": "3isk",
+      "description": "مسلسلات تركية مترجمة",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/3isk.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/3isk.png",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "5tv",
+      "name": "5TV",
+      "description": "أفلام ومسلسلات ودراما آسيوية",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/5tv.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/5tv.png",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "aflaam",
+      "name": "Aflaam",
+      "description": "أفلام ومسلسلات عربية وأجنبية",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/aflaam.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/aflaam.png",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "aia2tv",
+      "name": "Asia2tv 2",
+      "description": "دراما كورية ويابانية وصينية مترجمة",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/aia2tv.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/aia2tv.jpg",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "akwam",
+      "name": "Akwam",
+      "description": "أكوام — أفلام ومسلسلات وبرامج",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/akwam.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/akwam.jpg",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "alooytv",
+      "name": "Alooytv",
+      "description": "مسلسلات تركية وعربية ومدبلجة",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/alooytv.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/alooytv.jpg",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anim3rb",
+      "name": "Anime3rb",
+      "description": "أنمي مترجم",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/anim3rb.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/anim3rb.png",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anime-phoenix",
+      "name": "Anime-Phoenix",
+      "description": "أنمي مترجم",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/anime-phoenix.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/anime-phoenix.jpg",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anime4up",
+      "name": "Anime4up",
+      "description": "أنمي مترجم بجودات متعددة",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/anime4up.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/anime4up.jpg",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "animerco",
+      "name": "Animerco",
+      "description": "أنمي مترجم",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/animerco.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/animerco.png",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "animerift",
+      "name": "AnimeRift",
+      "description": "أنمي مترجم",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/animerift.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/animerift.png",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "animewitcher",
+      "name": "AnimeWitcher",
+      "description": "أنمي مترجم",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/animewitcher.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/animewitcher.png",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "bristege",
+      "name": "Brstej",
+      "description": "برستيج — أنمي ومسلسلات",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/bristege.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/bristege.webp",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "carateen",
+      "name": "Carateen",
+      "description": "كراتين — أفلام ومسلسلات وأنمي وكرتون",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/carateen.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/carateen.png",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cee",
+      "name": "Cee (🇮🇶)",
+      "description": "سي — أفلام ومسلسلات",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/cee.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/cee.png",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cimaclub",
+      "name": "CimaClub",
+      "description": "سيما كلوب — أفلام ومسلسلات وأنمي",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/cimaclub.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/cimaclub.jpg",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cimalight",
+      "name": "Cimalight",
+      "description": "سيما لايت — أفلام ومسلسلات",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/cimalight.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/cimalight.jpg",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cimatn",
+      "name": "Cimatn",
+      "description": "سيما تونس — أفلام ومسلسلات تونسية",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/cimatn.js",
+      "enabled": false,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/cimatn.jpg",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "cinemana",
+      "name": "Shabakaty Cinemana (🇮🇶)",
+      "description": "شبكتي سينمانا — أفلام ومسلسلات",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/cinemana.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/cinemana.jpg",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "dima-toon",
+      "name": "Dima toon",
+      "description": "ديما تون — كرتون وأنمي مدبلج",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/dima-toon.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/dima-toon.png",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "egy",
+      "name": "EgyWatch",
+      "description": "إيجي ووتش — أفلام ومسلسلات",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/egy.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/egy.png",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "egydead",
+      "name": "Egydead",
+      "description": "ايجي ديد — أفلام ومسلسلات",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/egydead.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/egydead.jpg",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "elif",
+      "name": "Elif",
+      "description": "إليف — مسلسلات تركية",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/elif.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/elif.jpg",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "eseek",
+      "name": "Eshek",
+      "description": "عشق — مسلسلات تركية",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/eseek.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/eseek.png",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "faselhd",
+      "name": "Faselhd",
+      "description": "فاصل إعلاني — أفلام ومسلسلات",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/faselhd.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/faselhd.jpg",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "krmzy",
+      "name": "Krmzy",
+      "description": "قرمزي — مسلسلات تركية",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/krmzy.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/krmzy.jpg",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "larozatv",
+      "name": "LarozaTv",
+      "description": "لاروزا — أفلام ومسلسلات",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/larozatv.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/larozatv.jpg",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "lodynet",
+      "name": "LodyNet",
+      "description": "لودي نت — مسلسلات وأفلام",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/lodynet.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/lodynet.png",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "mycima",
+      "name": "Mycima",
+      "description": "ماي سيما — أفلام ومسلسلات",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/mycima.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/mycima.jpg",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "oscartv",
+      "name": "OscarTv",
+      "description": "أوسكار تي في — مسلسلات",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/oscartv.js",
+      "enabled": false,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/oscartv.png",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "replaymatch",
+      "name": "FullMatchShows",
+      "description": "مباريات كاملة وإعادة",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/replaymatch.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/replaymatch.png",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "shahid4u",
+      "name": "Shahid4u",
+      "description": "شاهد فور يو — أفلام ومسلسلات",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/shahid4u.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/shahid4u.jpg",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "shahidwbas",
+      "name": "Shahidwbas",
+      "description": "شاهد وبس — مسلسلات رمضان",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/shahidwbas.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/shahidwbas.png",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "syria-live",
+      "name": "Syrialive",
+      "description": "سوريا لايف — بث مباشر",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/syria-live.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/syria-live.jpg",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "topcinema",
+      "name": "TopCinema",
+      "description": "توب سينما — أفلام ومسلسلات",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/topcinema.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/topcinema.png",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "tuktukcima",
+      "name": "Tuktukcima",
+      "description": "توك توك سيما — أفلام ومسلسلات",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/tuktukcima.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/tuktukcima.png",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "tuniflexblog",
+      "name": "TuniflexBlog",
+      "description": "توني فليكس بلوج — أفلام ومسلسلات",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/tuniflexblog.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/tuniflexblog.jpg",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "tuniflix",
+      "name": "Tuniflix",
+      "description": "توني فليكس — أفلام ومسلسلات",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/tuniflix.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/tuniflix.png",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "tvgarden",
+      "name": "TVgarden(Famelack)",
+      "description": "TVgarden — قنوات مباشرة",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/tvgarden.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/tvgarden.png",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "viu",
+      "name": "VIU",
+      "description": "فيو — مسلسلات وأفلام",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/viu.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/viu.jpg",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "vodu",
+      "name": "Vodu",
+      "description": "فودو — أفلام ومسلسلات",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/vodu.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/vodu.png",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "wecima",
+      "name": "WeCima",
+      "description": "وي سيما — أفلام ومسلسلات",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/wecima.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/wecima.png",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "witanime",
+      "name": "Witanime",
+      "description": "ويت أنمي — أنمي مترجم",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/witanime.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/witanime.png",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "yacintv",
+      "name": "Yacintv",
+      "description": "ياسين تيفي — قنوات مباشرة",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/yacintv.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/yacintv.jpg",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "description": "يوتيوب — أفلام ومسلسلات كاملة",
+      "version": "1.0.0",
+      "author": "Abodabodd / KerolesDawod",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/youtube.js",
+      "enabled": true,
+      "hasSettings": true,
+      "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icons/youtube.jpg",
+      "contentLanguage": [
+        "ar"
+      ],
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "supportsExternalPlayer": true
+    }
+  ]
+}

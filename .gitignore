@@ -1,0 +1,10 @@
+node_modules/
+package.json
+package-lock.json
+tools/
+icons.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
