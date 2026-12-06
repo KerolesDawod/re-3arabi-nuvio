@@ -420,7 +420,7 @@ async function extractMediaFromHtml(htmlRaw, pageUrl, baseUrl) {
 
   // 4. Iframes / data-embed / data-watch / data-server (up to 3 embeds)
   var embedUrls = [];
-  var embedRegex = /(?:<iframe[^>]*src|data-embed-url|data-embed|data-watch|data-server|data-src)=["']([^"']+)["']/gi;
+  var embedRegex = /(?:<iframe[^>]*src|data-embed-url|data-embed|data-watch|data-server(?:-url)?|data-src)=["']([^"']+)["']/gi;
   var em;
   while ((em = embedRegex.exec(html)) !== null) {
     var eUrl = fixUrl(em[1], baseUrl);
@@ -561,6 +561,10 @@ async function getStreams(tmdbId, mediaType, season, episode) {
 
     // Check if there is an intermediate watch link (e.g. a.watch_player, a.xtgo, /watching/, /watch/)
     var watchBtnMatch = html.match(/<a[^>]*href=["']([^"']+)["'][^>]*class=["'][^"']*(?:watch_player|xtgo|link-show)[^"']*["']|<a[^>]*class=["'][^"']*(?:watch_player|xtgo|link-show)[^"']*["'][^>]*href=["']([^"']+)["']/i);
+    // LarozaTV: "مشاهدة الآن" button with class ay-button-gold pointing to /watch/.../servers
+    if (!watchBtnMatch) {
+      watchBtnMatch = html.match(/<a[^>]*class=["'][^"']*ay-button-gold[^"']*["'][^>]*href=["']([^"']+\/watch\/[^"']+)["']/i);
+    }
     if (watchBtnMatch && (watchBtnMatch[1] || watchBtnMatch[2])) {
       var wUrl = fixUrl(watchBtnMatch[1] || watchBtnMatch[2], mainUrl);
       var wRes = await safeTextFetch(wUrl, { headers: { Referer: finalPageUrl } });
