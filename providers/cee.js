@@ -392,7 +392,7 @@ async function fetchSubtitlesForNb(apiV2, targetNb) {
     var isArabic = ext === "ass" || rawLang.indexOf("ar") !== -1 || sub.type === "ar";
     var langCode = isArabic ? "ar" : (sub.type || rawLang);
     var langLabel = isArabic
-      ? ("Arabic (" + ext.toUpperCase() + ") | ╪º┘ä╪╣╪▒╪¿┘è╪⌐")
+      ? ("Arabic (" + ext.toUpperCase() + ") | العربية")
       : ((sub.name || "Subtitle") + " (" + ext.toUpperCase() + ")");
 
     subtitles.push({

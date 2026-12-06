@@ -125,6 +125,15 @@ async function resolveTargetInfo(rawId, mediaType) {
   var orig = details.original_title || details.original_name;
   if (en && titles.indexOf(en) === -1) titles.push(en);
   if (orig && titles.indexOf(orig) === -1) titles.push(orig);
+  // Arabic sites often list the show without the trailing subtitle words
+  // (e.g. TMDB "سبونج بوب سكوير بانتس" vs. site "سبونج بوب").
+  for (var si = 0; si < titles.length; si++) {
+    var shortWords = String(titles[si]).split(/\s+/).filter(Boolean);
+    if (shortWords.length > 2 && /[\u0600-\u06ff]/.test(titles[si])) {
+      var shortTitle = shortWords.slice(0, 2).join(" ");
+      if (shortTitle.length > 2 && titles.indexOf(shortTitle) === -1) titles.push(shortTitle);
+    }
+  }
   return { titles: titles };
 }
 

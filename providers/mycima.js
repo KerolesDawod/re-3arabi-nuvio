@@ -15,9 +15,9 @@
 var DEFAULT_MAIN_URL = "https://mycima.tours";
 var DEFAULT_TMDB_API_KEY = "8265bd1679663a7ea12ac168da84d2e8";
 var PROVIDER_ID = "mycima";
-var PROVIDER_NAME = "MyCima | ┘à╪º┘è ╪│┘è┘à╪º";
+var PROVIDER_NAME = "MyCima | ماي سيما";
 var CUSTOM_PREFIX = "mycima_";
-var SEARCH_PATH = "/search/{query}";
+var SEARCH_PATH = "/filtering/?keywords={query}";
 var USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36";
 
 function getSettings() {
@@ -78,7 +78,7 @@ async function safeJsonFetch(url, options) {
 }
 
 var ADDON_META_RAW = "https://raw.githubusercontent.com/SafaaSalam/Arabic-Nuvio/main/addon/meta";
-var EP_WORD_RE = "(?:╪º┘ä╪¡┘ä┘é╪⌐|╪º┘ä╪¡┘ä┘é┘ç|╪¡┘ä┘é╪⌐|╪¡┘ä┘é┘ç|episode|episodes|ep)";
+var EP_WORD_RE = "(?:الحلقة|الحلقه|حلقة|حلقه|episode|episodes|ep)";
 
 function safeDecodeUri(s) {
   try { return decodeURIComponent(s); } catch (e) { return s; }
@@ -122,7 +122,7 @@ function findEpisodeUrl(html, baseUrl, season, episode) {
   var wantSeason = parseInt(season, 10) || 1;
   if (isNaN(wantEp)) return null;
   var epRe = new RegExp(EP_WORD_RE + "[\\s\\-_.:/]*0*(\\d{1,4})(?!\\d)", "i");
-  var seasonRe = /(?:╪º┘ä┘à┘ê╪│┘à|┘à┘ê╪│┘à|season)[\s\-_.:\/]*0*(\d{1,2})(?!\d)/i;
+  var seasonRe = /(?:الموسم|موسم|season)[\s\-_.:\/]*0*(\d{1,2})(?!\d)/i;
   var sxeRe = /(?:^|[^a-z])s0*(\d{1,2})[\s._-]*e0*(\d{1,4})(?!\d)/i;
   var host = "";
   try { host = new URL(baseUrl).hostname.replace(/^www\./, ""); } catch (e) {}
@@ -172,25 +172,35 @@ function urlIsEpisode(url, episode) {
 function pickBestSearchResult(html, pageUrl, titles) {
   var host = "";
   try { host = new URL(pageUrl).hostname; } catch (e) {}
-  var norm = function (s) { return safeDecodeUri(String(s || "")).toLowerCase().replace(/[^a-z0-9\u0600-\u06ff]+/g, " ").trim(); };
+  var norm = function (s) {
+    return safeDecodeUri(String(s || ""))
+      .toLowerCase()
+      .replace(/[\u0610-\u061a\u064b-\u065f\u0670]/g, "")
+      .replace(/[^a-z0-9\u0600-\u06ff]+/g, " ")
+      .trim();
+  };
   var wanted = [];
   for (var t = 0; t < titles.length; t++) { var n = norm(titles[t]); if (n.length > 1) wanted.push(n); }
-  var re = /<a\b[^>]*?href=["'](https?:\/\/[^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi;
+  var re = /<a\b[^>]*?href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi;
   var m;
   var bestUrl = null;
   var bestScore = 0;
   var cands = [];
   while ((m = re.exec(html)) !== null) {
-    var href = m[1];
+    var href = fixUrl(m[1], pageUrl);
+    if (!href || href.indexOf("http") !== 0) continue;
+    if (href.indexOf("#") !== -1) continue;
     if (host && href.indexOf(host) === -1) continue;
-    if (/\/(?:category|tag|genre|page|search|login|register|contact|wp-content|wp-admin|feed|author)\b/i.test(href)) continue;
+    if (/\/(?:category|tag|genre|page|search|login|register|contact|wp-content|wp-admin|feed|author)\//i.test(href)) continue;
+    if (/\/(?:movies?|series|episodes?|series-list|all-series|filtering|production|status)\/?$/i.test(href)) continue;
     if (href.replace(/\/+$/, "") === String(pageUrl).replace(/\/+$/, "")) continue;
     if (cands.indexOf(href) === -1) cands.push(href);
     var label = norm(stripTagsText(m[2]));
-    var hay = norm(stripTagsText(m[2]) + " " + href);
+    var hay = norm(stripTagsText(m[2]) + " " + safeDecodeUri(href));
     for (var w = 0; w < wanted.length; w++) {
       var score = 0;
       if (label === wanted[w]) score = 3000 + wanted[w].length;
+      else if ((" " + label + " ").indexOf(" " + wanted[w] + " ") !== -1) score = 2500 + wanted[w].length;
       else if ((" " + hay + " ").indexOf(" " + wanted[w] + " ") !== -1) score = 2000 + wanted[w].length;
       else if (hay.indexOf(wanted[w]) !== -1) score = 1000 + wanted[w].length;
       if (score > bestScore) { bestScore = score; bestUrl = href; }
@@ -200,14 +210,14 @@ function pickBestSearchResult(html, pageUrl, titles) {
   return cands.length === 1 ? cands[0] : null;
 }
 
-
 function fixUrl(url, baseUrl) {
   if (!url) return "";
   var u = String(url).trim();
-  if (u.indexOf("http://") === 0 || u.indexOf("https://") === 0) return u;
   if (u.indexOf("//") === 0) return "https:" + u;
-  if (u.indexOf("/") === 0) return baseUrl + u;
-  return baseUrl + "/" + u;
+  try { return new URL(u, baseUrl || "https://example.com").toString(); } catch (e) {}
+  if (u.indexOf("http://") === 0 || u.indexOf("https://") === 0) return u;
+  var origin = String(baseUrl || "").replace(/\/+$/, "");
+  return u.indexOf("/") === 0 ? origin + u : origin + "/" + u;
 }
 
 function unpackDeanEdwards(evalText) {
@@ -320,6 +330,15 @@ async function resolveTargetInfo(rawId, mediaType) {
           titles.push(String(t).trim());
         }
       }
+    }
+  }
+  // Arabic sites often list the show without the trailing subtitle words
+  // (e.g. TMDB "سبونج بوب سكوير بانتس" vs. site "سبونج بوب").
+  for (var si = 0; si < titles.length; si++) {
+    var shortWords = String(titles[si]).split(/\s+/).filter(Boolean);
+    if (shortWords.length > 2 && /[\u0600-\u06ff]/.test(titles[si])) {
+      var shortTitle = shortWords.slice(0, 2).join(" ");
+      if (shortTitle.length > 2 && titles.indexOf(shortTitle) === -1) titles.push(shortTitle);
     }
   }
   return { titles: titles };
@@ -535,6 +554,8 @@ async function getStreams(tmdbId, mediaType, season, episode) {
     for (var k = 0; k < extracted.length; k++) {
       var item = extracted[k];
       if (!item || !item.url || seen[item.url]) continue;
+
+      if (/blank\.mp4|sample\.mp4|placeholder\.(?:mp4|m3u8)/i.test(item.url)) continue;
       seen[item.url] = true;
       var isHls = item.url.indexOf(".m3u8") !== -1;
       streams.push({

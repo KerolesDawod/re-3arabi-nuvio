@@ -179,7 +179,7 @@ async function getStreams(tmdbId, mediaType, season, episode) {
       while ((epM = epRegex.exec(pageHtml)) !== null) {
         var epHref = epM[1];
         var epTitle = epM[2].replace(/<[^>]+>/g, "").trim();
-        var numMatch = epTitle.match(/(?:╪º┘ä╪¡┘ä┘é╪⌐|╪¡┘ä┘é╪⌐|Episode)\s*:?\s*(\d+)/i) || epHref.match(/\/episode\/\d+\/[^/]+\/[^/]+-(\d+)$/i);
+        var numMatch = epTitle.match(/(?:الحلقة|حلقة|Episode)\s*:?\s*(\d+)/i) || epHref.match(/\/episode\/\d+\/[^/]+\/[^/]+-(\d+)$/i);
         epLinks.push({
           url: epHref,
           ep: numMatch ? parseInt(numMatch[1], 10) : null

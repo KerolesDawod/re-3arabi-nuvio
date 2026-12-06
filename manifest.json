@@ -1,6 +1,6 @@
 {
   "name": "3rabi عربي",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "مستودع 3rabi عربي لإضافات Nuvio — نسخة Nuvio من مستودع CloudStream الشهير، بنفس المواقع والإضافات.",
   "author": "Abodabodd",
   "logo": "https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/icon.png",
@@ -9,7 +9,7 @@
       "id": "3isk",
       "name": "3isk",
       "description": "مسلسلات تركية مترجمة",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -33,7 +33,7 @@
       "id": "5tv",
       "name": "5TV",
       "description": "أفلام ومسلسلات ودراما آسيوية",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -57,7 +57,7 @@
       "id": "aflaam",
       "name": "Aflaam",
       "description": "أفلام ومسلسلات عربية وأجنبية",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -81,7 +81,7 @@
       "id": "aia2tv",
       "name": "Asia2tv 2",
       "description": "دراما كورية ويابانية وصينية مترجمة",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -105,7 +105,7 @@
       "id": "akwam",
       "name": "Akwam",
       "description": "أكوام — أفلام ومسلسلات وبرامج",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -129,7 +129,7 @@
       "id": "alooytv",
       "name": "Alooytv",
       "description": "مسلسلات تركية وعربية ومدبلجة",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -153,7 +153,7 @@
       "id": "anim3rb",
       "name": "Anime3rb",
       "description": "أنمي مترجم",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -177,7 +177,7 @@
       "id": "anime-phoenix",
       "name": "Anime-Phoenix",
       "description": "أنمي مترجم",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -201,7 +201,7 @@
       "id": "anime4up",
       "name": "Anime4up",
       "description": "أنمي مترجم بجودات متعددة",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -225,7 +225,7 @@
       "id": "animerco",
       "name": "Animerco",
       "description": "أنمي مترجم",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -249,7 +249,7 @@
       "id": "animerift",
       "name": "AnimeRift",
       "description": "أنمي مترجم",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -273,7 +273,7 @@
       "id": "animewitcher",
       "name": "AnimeWitcher",
       "description": "أنمي مترجم",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -297,7 +297,7 @@
       "id": "bristege",
       "name": "Brstej",
       "description": "برستيج — أنمي ومسلسلات",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -321,7 +321,7 @@
       "id": "carateen",
       "name": "Carateen",
       "description": "كراتين — أفلام ومسلسلات وأنمي وكرتون",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -345,7 +345,7 @@
       "id": "cee",
       "name": "Cee (🇮🇶)",
       "description": "سي — أفلام ومسلسلات",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -369,7 +369,7 @@
       "id": "cimaclub",
       "name": "CimaClub",
       "description": "سيما كلوب — أفلام ومسلسلات وأنمي",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -393,7 +393,7 @@
       "id": "cimalight",
       "name": "Cimalight",
       "description": "سيما لايت — أفلام ومسلسلات",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -417,7 +417,7 @@
       "id": "cimatn",
       "name": "Cimatn",
       "description": "سيما تونس — أفلام ومسلسلات تونسية",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -441,7 +441,7 @@
       "id": "cinemana",
       "name": "Shabakaty Cinemana (🇮🇶)",
       "description": "شبكتي سينمانا — أفلام ومسلسلات",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -465,7 +465,7 @@
       "id": "dima-toon",
       "name": "Dima toon",
       "description": "ديما تون — كرتون وأنمي مدبلج",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -489,7 +489,7 @@
       "id": "egy",
       "name": "EgyWatch",
       "description": "إيجي ووتش — أفلام ومسلسلات",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -513,7 +513,7 @@
       "id": "egydead",
       "name": "Egydead",
       "description": "ايجي ديد — أفلام ومسلسلات",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -537,7 +537,7 @@
       "id": "elif",
       "name": "Elif",
       "description": "إليف — مسلسلات تركية",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -561,7 +561,7 @@
       "id": "eseek",
       "name": "Eshek",
       "description": "عشق — مسلسلات تركية",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -585,7 +585,7 @@
       "id": "faselhd",
       "name": "Faselhd",
       "description": "فاصل إعلاني — أفلام ومسلسلات",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -609,7 +609,7 @@
       "id": "krmzy",
       "name": "Krmzy",
       "description": "قرمزي — مسلسلات تركية",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -633,7 +633,7 @@
       "id": "larozatv",
       "name": "LarozaTv",
       "description": "لاروزا — أفلام ومسلسلات",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -657,7 +657,7 @@
       "id": "lodynet",
       "name": "LodyNet",
       "description": "لودي نت — مسلسلات وأفلام",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -681,7 +681,7 @@
       "id": "mycima",
       "name": "Mycima",
       "description": "ماي سيما — أفلام ومسلسلات",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -705,7 +705,7 @@
       "id": "oscartv",
       "name": "OscarTv",
       "description": "أوسكار تي في — مسلسلات",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -729,7 +729,7 @@
       "id": "replaymatch",
       "name": "FullMatchShows",
       "description": "مباريات كاملة وإعادة",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -753,7 +753,7 @@
       "id": "shahid4u",
       "name": "Shahid4u",
       "description": "شاهد فور يو — أفلام ومسلسلات",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -777,7 +777,7 @@
       "id": "shahidwbas",
       "name": "Shahidwbas",
       "description": "شاهد وبس — مسلسلات رمضان",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -801,7 +801,7 @@
       "id": "syria-live",
       "name": "Syrialive",
       "description": "سوريا لايف — بث مباشر",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -825,7 +825,7 @@
       "id": "topcinema",
       "name": "TopCinema",
       "description": "توب سينما — أفلام ومسلسلات",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -849,7 +849,7 @@
       "id": "tuktukcima",
       "name": "Tuktukcima",
       "description": "توك توك سيما — أفلام ومسلسلات",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -873,7 +873,7 @@
       "id": "tuniflexblog",
       "name": "TuniflexBlog",
       "description": "توني فليكس بلوج — أفلام ومسلسلات",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -897,7 +897,7 @@
       "id": "tuniflix",
       "name": "Tuniflix",
       "description": "توني فليكس — أفلام ومسلسلات",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -921,7 +921,7 @@
       "id": "tvgarden",
       "name": "TVgarden(Famelack)",
       "description": "TVgarden — قنوات مباشرة",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -945,7 +945,7 @@
       "id": "viu",
       "name": "VIU",
       "description": "فيو — مسلسلات وأفلام",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -969,7 +969,7 @@
       "id": "vodu",
       "name": "Vodu",
       "description": "فودو — أفلام ومسلسلات",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -993,7 +993,7 @@
       "id": "wecima",
       "name": "WeCima",
       "description": "وي سيما — أفلام ومسلسلات",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -1017,7 +1017,7 @@
       "id": "witanime",
       "name": "Witanime",
       "description": "ويت أنمي — أنمي مترجم",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -1041,7 +1041,7 @@
       "id": "yacintv",
       "name": "Yacintv",
       "description": "ياسين تيفي — قنوات مباشرة",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",
@@ -1065,7 +1065,7 @@
       "id": "youtube",
       "name": "YouTube",
       "description": "يوتيوب — أفلام ومسلسلات كاملة",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Abodabodd / KerolesDawod",
       "supportedTypes": [
         "movie",

@@ -166,6 +166,15 @@ async function resolveTmdbTitles(rawId, mediaType) {
   if (orig && titles.indexOf(orig) === -1) titles.push(orig);
   if (en && titles.indexOf(en) === -1) titles.push(en);
 
+  // Arabic sites often list the show without the trailing subtitle words
+  // (e.g. TMDB "سبونج بوب سكوير بانتس" vs. site "سبونج بوب").
+  for (var si = 0; si < titles.length; si++) {
+    var shortWords = String(titles[si]).split(/\s+/).filter(Boolean);
+    if (shortWords.length > 2 && /[\u0600-\u06ff]/.test(titles[si])) {
+      var shortTitle = shortWords.slice(0, 2).join(" ");
+      if (shortTitle.length > 2 && titles.indexOf(shortTitle) === -1) titles.push(shortTitle);
+    }
+  }
   return { titles: titles };
 }
 
@@ -373,6 +382,8 @@ async function getStreams(tmdbId, mediaType, season, episode) {
       for (var k = 0; k < mediaItems.length; k++) {
         var item = mediaItems[k];
         if (!item || !item.url || seen[item.url]) continue;
+
+        if (/blank\.mp4|sample\.mp4|placeholder\.(?:mp4|m3u8)/i.test(item.url)) continue;
         seen[item.url] = true;
         var isHls = item.url.indexOf(".m3u8") !== -1;
         streams.push({

@@ -71,6 +71,21 @@ https://raw.githubusercontent.com/KerolesDawod/re-3arabi-nuvio/main/manifest.jso
 
 ---
 
+## حالة الاختبار / Testing status
+
+اختُبرت الإضافات عبر الإنترنت من شبكة الاختبار. النتائج تختلف حسب الدولة وVPN ومزود الخدمة، لذلك لا يعني فشل موقع عندنا أنه لا يعمل عندك.
+
+The providers were tested online from the test network. Results vary by country, VPN, and ISP, so a site failing here may still work for you.
+
+- **تعمل وتعيد روابط بث مباشرة / Verified working:** `Aflaam`, `Dima toon`.
+- **تصل إلى السيرفرات النهائية لكنها محمية بـ Cloudflare / Cloudflare-protected players:** `3isk`.
+- **Cloudflare 403 من شبكة الاختبار / Cloudflare 403 during testing:** `5TV`, `Anim3rb`, `Anime-Phoenix`, `Animerco`, `Carateen`, `Cimalight`, `EgyWatch`, `Egydead`, `Elif`, `Faselhd`, `Mycima`, `Shahidwbas`, `Tuktukcima`, `WeCima`, `Witanime`, `Cimaclub`, `TopCinema`.
+- **نطاقات متوقفة أو منتهية / Dead or suspended domains:** `Cee`, `Cinemana`, `Tuniflix`, `Vodu`.
+- **قنوات مباشرة لا تعتمد على TMDB / Live channels without TMDB IDs:** `TVgarden`, `Replaymatch`, `Syrialive`, `Yacintv`. Nuvio passes TMDB IDs, so these cannot reliably resolve a channel.
+- بقية الإضافات نُقلت كما هي من المصدر، لكن لم نتمكن من التحقق منها بالكامل بسبب الحجب أو تغيّر تصميم المواقع. / The remaining providers were ported faithfully but could not be fully verified because of blocking or site redesigns.
+
+---
+
 ## Credits / الحقوق
 
 - Original CloudStream repository, provider code, branding, and icons: **Abodabodd** — <https://github.com/Abodabodd/re-3arabi>
@@ -92,6 +107,6 @@ If you are a rights holder and believe that a provider in this repository violat
 - Each provider exports `getStreams(tmdbId, mediaType, season, episode)` and optionally `onSettings()`.
 - Providers return stream objects: `{ name, title, url, quality, size, headers, subtitles, ... }`.
 - Content language: `ar`.
-- Manifest version: `1.0.0`.
+- Manifest version: `1.0.1`.
 - Original source archive: CloudStream plugin list from `Abodabodd/re-3arabi` (`builds/plugins.json`).
 
