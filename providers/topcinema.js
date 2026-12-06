@@ -12,7 +12,7 @@
  * Compatible with NuvioTV and NuvioMobile (QuickJS).
  */
 
-var DEFAULT_MAIN_URL = "https://topcinemaa.one";
+var DEFAULT_MAIN_URL = "https://web8.topcinema.cam";
 var DEFAULT_TMDB_API_KEY = "8265bd1679663a7ea12ac168da84d2e8";
 var PROVIDER_ID = "topcinema";
 var PROVIDER_NAME = "Top Cinema | توب سينما";
