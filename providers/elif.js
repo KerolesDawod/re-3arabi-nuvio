@@ -125,7 +125,7 @@ function findEpisodeUrl(html, baseUrl, season, episode) {
   var seasonRe = /(?:الموسم|موسم|season)[\s\-_.:\/]*0*(\d{1,2})(?!\d)/i;
   var sxeRe = /(?:^|[^a-z])s0*(\d{1,2})[\s._-]*e0*(\d{1,4})(?!\d)/i;
   var host = "";
-  try { host = new URL(baseUrl).hostname.replace(/^www\./, ""); } catch (e) {}
+  try { host = String(baseUrl).replace(/^https?:\/\//, "").split("/")[0].replace(/^www\./, ""); } catch (e) {}
   var best = null;
   var re = /<a\b[^>]*?href=["']([^"'#]+)["'][^>]*>([\s\S]*?)<\/a>/gi;
   var m;
@@ -171,7 +171,7 @@ function urlIsEpisode(url, episode) {
 // search returned exactly one candidate.
 function pickBestSearchResult(html, pageUrl, titles) {
   var host = "";
-  try { host = new URL(pageUrl).hostname; } catch (e) {}
+  try { host = String(pageUrl).replace(/^https?:\/\//, "").split("/")[0]; } catch (e) {}
   var norm = function (s) {
     return safeDecodeUri(String(s || ""))
       .toLowerCase()
@@ -214,7 +214,6 @@ function fixUrl(url, baseUrl) {
   if (!url) return "";
   var u = String(url).trim();
   if (u.indexOf("//") === 0) return "https:" + u;
-  try { return new URL(u, baseUrl || "https://example.com").toString(); } catch (e) {}
   if (u.indexOf("http://") === 0 || u.indexOf("https://") === 0) return u;
   var origin = String(baseUrl || "").replace(/\/+$/, "");
   return u.indexOf("/") === 0 ? origin + u : origin + "/" + u;

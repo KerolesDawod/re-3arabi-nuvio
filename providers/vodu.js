@@ -46,7 +46,7 @@ function fixUrl(url, base) {
   if (u.indexOf("//") === 0) return "https:" + u;
   if (/^https?:\/\//i.test(u)) return u;
   if (u.charAt(0) === "/") {
-    try { return new URL(base).origin + u; } catch (e) { return base.replace(/\/+$/, "") + u; }
+    try { return String(base).replace(/^https?:\/\/[^/]+/, "") + u; } catch (e) { return base.replace(/\/+$/, "") + u; }
   }
   return base.replace(/\/+$/, "") + "/" + u.replace(/^\/+/, "");
 }
