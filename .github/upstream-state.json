@@ -1,0 +1,493 @@
+{
+  "schema": 1,
+  "upstream": {
+    "mainSha": "e3149e0245c1533f0f714083a45345b28fb74220",
+    "buildsSha": "4fc97b5f69f747d276a3ed756c0f77ed9eca8956",
+    "pluginsUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/plugins.json"
+  },
+  "plugins": {
+    "3isk": {
+      "version": 2,
+      "status": 1,
+      "name": "3isk",
+      "fileHash": "sha256-c94b00a5faf005851769037c2f2158117fdcf0faa015a52ba42beab05aa2f8aa",
+      "iconUrl": "https://3esk.onl/wp-content/uploads/2021/01/3isk-logo.png"
+    },
+    "5TV": {
+      "version": 3,
+      "status": 1,
+      "name": "5TV",
+      "fileHash": "sha256-c6a3061cac406cc259c82996c07bcff9a8737e73228437832a67b799eb26009b",
+      "iconUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/5TV/icon.png"
+    },
+    "Aflaam": {
+      "version": 2,
+      "status": 1,
+      "name": "Aflaam",
+      "fileHash": "sha256-e20404da8384e7f5873f682a1908181751db574df035b607966dfb4acbd849b0",
+      "iconUrl": "https://aflaam.com/style/assets/images/logo.png"
+    },
+    "Aia2tv 2": {
+      "version": 5,
+      "status": 1,
+      "name": "Asia2tv 2",
+      "fileHash": "sha256-ad0a5830db004c19eaa71775c25eba00eeb743564121ff19d677017c8051c499",
+      "iconUrl": "https://media.licdn.com/dms/image/v2/C4D0BAQEhyYSi351HRw/company-logo_200_200/company-logo_200_200/0/1630489719119?e=2147483647&v=beta&t=Br69OJ2AwT5vdJHgl-DTvliEqOmp6VQLYwUWcFqG4u4"
+    },
+    "Akwam": {
+      "version": 4,
+      "status": 1,
+      "name": "Akwam",
+      "fileHash": "sha256-50f9777349cb0a40cd1cb60bca18efd1b3d82191f375810d4670ed79ba728843",
+      "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2vuGLv4zY3XpoN2jza2unCQ95xFfypfe-h3k3xteMbGxl7taw-ziXyNg&s=10"
+    },
+    "Alooytv": {
+      "version": 3,
+      "status": 1,
+      "name": "Alooytv",
+      "fileHash": "sha256-9b39d99a0ac442bab6b43ebd9e53d8267a73781466352199b06620848dd5ac0b",
+      "iconUrl": "https://fitnur.com/uploads/avatars/c5ae8dadf88bcea9549657ec451a1563.jpg"
+    },
+    "Anim3rb": {
+      "version": 2,
+      "status": 1,
+      "name": "Anime3rb",
+      "fileHash": "sha256-60549f8a6def2dc2455c6d2aba476104ca676e7c935d09e6f8e41ca6a3d51d67",
+      "iconUrl": "https://images.anime3rb.com/favicon/apple-touch-icon.png"
+    },
+    "Anime-Phoenix": {
+      "version": 2,
+      "status": 1,
+      "name": "Anime-Phoenix",
+      "fileHash": "sha256-d3f0c1e3ad811774615c40c7bb88cadd34bc56118020090b3605e7b5c57ac6a6",
+      "iconUrl": "https://yt3.googleusercontent.com/mBIIR5cqQC4Y-o7HaxbkJfs305X6tbHLSNPk6MRMCDJsH8xP0SfGhK-CBDpSmH95wSff9z99sg=s900-c-k-c0x00ffffff-no-rj"
+    },
+    "Anime4up": {
+      "version": 4,
+      "status": 1,
+      "name": "Anime4up",
+      "fileHash": "sha256-c4eed860f38597823cb2feb4da00f1c18b0551623efbc23311435b09d27b6ec5",
+      "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkVDfHjqUpRyrWJjW8wUHH87BhSO6B9uxI-B80sAy_AQ&s=10"
+    },
+    "AnimeRift": {
+      "version": 3,
+      "status": 1,
+      "name": "AnimeRift",
+      "fileHash": "sha256-5f3f44990d0ac7cd750773b5a971595ed393083bd1575fcae73501db208bf2de",
+      "iconUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/AnimeRift/icon.png"
+    },
+    "Animerco": {
+      "version": 4,
+      "status": 1,
+      "name": "Animerco",
+      "fileHash": "sha256-970322f4969467c943711c3a257657684dac3a191743d3efde76687a0257e07b",
+      "iconUrl": "https://raw.githubusercontent.com/Abodabodd/Oldarabrepo/refs/heads/main/img/file_0000000042f861f49090744dc097ee2f.png"
+    },
+    "Animewitcher": {
+      "version": 5,
+      "status": 1,
+      "name": "AnimeWitcher",
+      "fileHash": "sha256-760a015a4bcaba38eb6394c5908798a832ef26f4b28e1472468d5b7bb602b87a",
+      "iconUrl": "https://raw.githubusercontent.com/Abodabodd/Oldarabrepo/refs/heads/main/img/anime_witcher_round_icon.png"
+    },
+    "Bristege": {
+      "version": 4,
+      "status": 1,
+      "name": "Brstej",
+      "fileHash": "sha256-8812f5dbe5fe5dd926a90dab1fe47c298d79ab5641b25e48cb3cb27204e5881c",
+      "iconUrl": "https://amd.brstej.com/22.png"
+    },
+    "Carateen": {
+      "version": 2,
+      "status": 1,
+      "name": "Carateen",
+      "fileHash": "sha256-2c790fea78a85cfe39aa99016f638b98669d97e657c2cb27c527663622e54dfc",
+      "iconUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/Carateen/icon.png"
+    },
+    "Cee": {
+      "version": 2,
+      "status": 1,
+      "name": "Cee (🇮🇶)",
+      "fileHash": "sha256-ba0b10a5996a1de5cbf2a072efff564dad504ad10eebc503309e64b1a0af3176",
+      "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNEnHalnMz2EfG48BZUI6iC86seq09uafFngG8gz1OWQ&s=10"
+    },
+    "CimaClub": {
+      "version": 3,
+      "status": 1,
+      "name": "CimaClub",
+      "fileHash": "sha256-3013a271cc5849b1dbfc8b1bec7eaf8e88c435b7fe2efd198e8fbeb20e9728c2",
+      "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX1z-0NYyzyEiFs4q7X9c8SSBR6kJtVl7f7A&s"
+    },
+    "Cimalight": {
+      "version": 3,
+      "status": 1,
+      "name": "Cimalight",
+      "fileHash": "sha256-702532c7e59618ce7aabfd35a3b69b41a79525b57b1b365a08303e2ee9aa0226",
+      "iconUrl": "https://yt3.googleusercontent.com/n2PDvQiQVV00JjGsg66dvMZKmyoolvCeu59Xe40pmEvhiMNE1tHqKsoEY1IpfdNNXdlle4It=s900-c-k-c0x00ffffff-no-rj"
+    },
+    "Cimatn": {
+      "version": 3,
+      "status": 0,
+      "name": "Cimatn",
+      "fileHash": "sha256-01d07587d4762b13f124ca7b4350f8c79c7ad4ef5b919f3d9ad4557b7d053ea9",
+      "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-7OxHmLaqTWIj7eJv55zxus1xKVp5ssQPAKYjydt7Lg&s"
+    },
+    "Egy": {
+      "version": 3,
+      "status": 1,
+      "name": "EgyWatch",
+      "fileHash": "sha256-5b904ae7bb6d4665df5452c2772d98aa0cbb06981e911f39b16872eee9f573a2",
+      "iconUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/Egy/icon.png"
+    },
+    "Egydead": {
+      "version": 4,
+      "status": 1,
+      "name": "Egydead",
+      "fileHash": "sha256-1c1c31fc1338d3439a90aacb6198326831a3e7af4d52e7aef5b14f30d0397b05",
+      "iconUrl": "https://yt3.googleusercontent.com/ytc/AIdro_kgVTM6DJtx3tcS4gkPOOPnwFXKNhsrFyMRigWOlWomuQ=s900-c-k-c0x00ffffff-no-rj"
+    },
+    "Elif": {
+      "version": 2,
+      "status": 1,
+      "name": "Elif",
+      "fileHash": "sha256-9bd1f22bd17cc965822d7632a06ce1bd05abfb0912f4197a6f8bd26f35bee06b",
+      "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQq14Sk88U37tIhiRndbNczqn0ectswZly90f1oCa_zbg&s=10"
+    },
+    "Faselhd": {
+      "version": 7,
+      "status": 1,
+      "name": "Faselhd",
+      "fileHash": "sha256-8d18d13ba1e30f5ec41de4434d946ec65391df9e4e386492d7ad90bc76d70907",
+      "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ03aoQBNDy_Hkm5MUGGvluPvK7To7BdGiSnzQn7WJ3fQ&s=10"
+    },
+    "Krmzy": {
+      "version": 2,
+      "status": 1,
+      "name": "Krmzy",
+      "fileHash": "sha256-2cf8fd4fdd8840bd3e785c07fb43e00f2cfb45f3a6201304549c9a07efacddac",
+      "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwTnAJOvyri3uHzHxjkEdlaBBKs8MAvIuJtFmCoo9u5qYiuFpHZjcl6tDi&s=10"
+    },
+    "LarozaTv": {
+      "version": 1,
+      "status": 1,
+      "name": "LarozaTv",
+      "fileHash": "sha256-4962ce93dc999ca22383227a1a8f98938892fcaada11f1292b4929f6a8ea2878",
+      "iconUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/LarozaTv/icon.jpg"
+    },
+    "Lodynet": {
+      "version": 3,
+      "status": 1,
+      "name": "LodyNet",
+      "fileHash": "sha256-79a853a9b5a84ead13bc7ee474d2acf58c734758c4ab0741d98300b6539fdf2e",
+      "iconUrl": "https://lodynet.watch/wp-content/themes/Lodynet2020/Img/Logo.webp"
+    },
+    "MyCimaProvider": {
+      "version": 3,
+      "status": 1,
+      "name": "Mycima",
+      "fileHash": "sha256-9f60e9c323d36a8cc86db3a5d588991b562d6af20117a617ec60d19c1da8b446",
+      "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxoF3lscri32oVf0iQlhbjFEoUn2xg3OmQIx4wYdDmqw&s"
+    },
+    "OscarTv": {
+      "version": 2,
+      "status": 0,
+      "name": "OscarTv",
+      "fileHash": "sha256-66f73150539b08274a7ef339abad52932cefa6d0957f8f31f0bf5307a098bb53",
+      "iconUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/OscarTv/icon.png"
+    },
+    "Replaymatch": {
+      "version": 4,
+      "status": 1,
+      "name": "FullMatchShows",
+      "fileHash": "sha256-61427b517db172d63aef953b3c3a6e4389404724d682fabe32cece0d60047407",
+      "iconUrl": "https://fullmatchshows.com/wp-content/uploads/2024/04/LOGOSASO.png"
+    },
+    "Shahid4u": {
+      "version": 5,
+      "status": 1,
+      "name": "Shahid4u",
+      "fileHash": "sha256-0afb04c4aa15a73d77578397fefb1d6af842b8afbe99f962a63f305a2c2778a9",
+      "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3Ig85ZYdRsjDw--peeI2RsBqOWmvnmvKKsT4UONdPMQ&s=10"
+    },
+    "Shahidwbas": {
+      "version": 2,
+      "status": 1,
+      "name": "Shahidwbas",
+      "fileHash": "sha256-07da67cd795d17b5b8189cfdfb544b429563260c6182397ccdb2244f193a622d",
+      "iconUrl": "https://cdn.wccftech.com/wp-content/uploads/2018/01/Youtube-music.png"
+    },
+    "Syria-live": {
+      "version": 4,
+      "status": 1,
+      "name": "Syrialive",
+      "fileHash": "sha256-8fac8b28666c1bdfd69338b78c7c9fe4c0759042b65cb9ba99103b3f4a1c20e8",
+      "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF607wnarFL8Ob8KLPahUPJzcLjbtg1pEH0A&s"
+    },
+    "TVgarden": {
+      "version": 3,
+      "status": 1,
+      "name": "TVgarden(Famelack)",
+      "fileHash": "sha256-38414688be7f033ced09e830028b4f488d4432b1831b4b5bc6bc62dc0b91ebb9",
+      "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9Lci-tXtOtWaHcEp9An7bqIkXs4yzH7EcfA&s"
+    },
+    "Topcinema": {
+      "version": 2,
+      "status": 1,
+      "name": "TopCinema",
+      "fileHash": "sha256-df67b3c8f47a04bcf892d54bc794507ee0998a46d710d0c4046a2c2bf7e456a2",
+      "iconUrl": "https://web8.topcinema.cam/wp-content/uploads/2023/05/cropped-icon-32x32.png"
+    },
+    "TukTukcima": {
+      "version": 2,
+      "status": 1,
+      "name": "Tuktukcima",
+      "fileHash": "sha256-c3269d7f149e53773adb026be70248cb9f88581f1eb9a7df8d670057e7bd1a31",
+      "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ10TEG3tTtkEF9_g3IslEP3xs0wx9EVhBs7b_H5M1gpg&s=10"
+    },
+    "TuniflexBlog": {
+      "version": 4,
+      "status": 1,
+      "name": "TuniflexBlog",
+      "fileHash": "sha256-ef58a260d9e8e4f3871aaa19b746f8f4c62e314b5a6d498905137e39d03ccdde",
+      "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo47ccjaIfUnxJjGujQd6qTKTZH70W6LFeaFXht5TE8w&s"
+    },
+    "Tuniflix": {
+      "version": 2,
+      "status": 1,
+      "name": "Tuniflix",
+      "fileHash": "sha256-3e662928ff7f2dbd2c50f8050fc59caad288bad8112921b9a20639a59d9a4c6a",
+      "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe95deIIAAbyR9ArSievPWdM2QwiVG9bbQ6Y1uDIbRBpathzSs45b8uQ4&s=10"
+    },
+    "Viu": {
+      "version": 2,
+      "status": 1,
+      "name": "VIU",
+      "fileHash": "sha256-cfe2f00d6c432a168708832ac48464d17b18622512311f556cd6e18c9126f9e9",
+      "iconUrl": "https://img.utdstc.com/icon/a99/c9e/a99c9ee56e731144b335282e9981a54a7584be93fc9644ad7a03b45552307876:200"
+    },
+    "Vodu": {
+      "version": 1,
+      "status": 1,
+      "name": "Vodu",
+      "fileHash": "sha256-fd2875dd35ab465d3c48e05b950d7b85a0051b869a67755242ac058634d12b3b",
+      "iconUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/Vodu/icon.png"
+    },
+    "Wecima": {
+      "version": 4,
+      "status": 1,
+      "name": "WeCima",
+      "fileHash": "sha256-89a52544b366ba42e53cd85ce5e8ecff604e9775dcb6531c160558b1c6178ad7",
+      "iconUrl": "https://wecima.ac/static/img/favicon.png"
+    },
+    "Witanime": {
+      "version": 4,
+      "status": 1,
+      "name": "Witanime",
+      "fileHash": "sha256-eff5c5c9b9fabbbd3935ef4238393ec4619ae1b21d206dd6350cb3faefe43be0",
+      "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7AH2oC7LwumXRpHM8_WLpIFvDIfmS67jkjlhsCKpPaZdqcneigzUQX4g&s=10"
+    },
+    "Yacintv": {
+      "version": 6,
+      "status": 1,
+      "name": "Yacintv",
+      "fileHash": "sha256-f25c1ba468fb7b8889a6df4bfef817ebb229653dc18739b47fcbff3f0baa1aec",
+      "iconUrl": "https://yt3.googleusercontent.com/ulm35tweg3do5istps0TgCjMmJSVczGUL2NIrXMwI1DDRi5ty29BIzQSUHVgqZN5CSo1PHhiA6M=s900-c-k-c0x00ffffff-no-rj"
+    },
+    "Youtube": {
+      "version": 3,
+      "status": 1,
+      "name": "YouTube",
+      "fileHash": "sha256-aff2fd145d58601af6f843646d678fcd07d0aea493d979772a72fafa6bc48a9a",
+      "iconUrl": "https://raw.githubusercontent.com/Abodabodd/Oldarabrepo/refs/heads/main/img/IMG_%D9%A2%D9%A0%D9%A2%D9%A5%D9%A1%D9%A2%D9%A0%D9%A6_%D9%A1%D9%A7%D9%A2%D9%A6%D9%A1%D9%A6.jpg"
+    },
+    "cinemana": {
+      "version": 5,
+      "status": 1,
+      "name": "Shabakaty Cinemana (🇮🇶)",
+      "fileHash": "sha256-7962d550ffc410155c9c67ff79b7682ae1a3dcb50a627a8b739f99f142def7b2",
+      "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZlAGH56cEnNEL93W3QqZWpUe8XR8i90olTA&s"
+    },
+    "dima-toon": {
+      "version": 2,
+      "status": 1,
+      "name": "Dima toon",
+      "fileHash": "sha256-cc92b98d7eb1eac19ef9c450363ec88fc881ad2deb36aa51a93ae48d3ab45b85",
+      "iconUrl": "https://www.dima-toon.com/wp-content/uploads/2025/10/DimaToonlogo11.png"
+    },
+    "eseek": {
+      "version": 4,
+      "status": 1,
+      "name": "Eshek",
+      "fileHash": "sha256-bc8d81c7d4c3ee8aa2420fddabf756664b60242fbc10aa508f90e4c0c7d4a216",
+      "iconUrl": "https://gesseh.net/wp-content/uploads/2024/10/keesatlogo.png"
+    }
+  },
+  "domains": {
+    "3isk": "https://3esk.onl",
+    "5tv": "https://5tv.rest",
+    "aflaam": "https://aflaam.com",
+    "aia2tv": "https://ww1.asia2tv.pw",
+    "akwam": "https://akwam.ss",
+    "alooytv": "https://fitnur.com/alooytv",
+    "anim3rb": "https://anime3rb.com",
+    "anime-phoenix": "https://anime-phoenix.com",
+    "anime4up": "https://w1.anime4up.rest",
+    "animerco": "https://gat.animerco.org",
+    "animerift": "https://gateway.kindlewick.xyz/api/v5",
+    "animewitcher": "https://animewitcher.com",
+    "bristege": "https://hd1.brstej.com",
+    "carateen": "https://carateen.tv",
+    "cee": "https://cee.buzz",
+    "cimaclub": "https://cimacub.com",
+    "cimalight": "https://r.cimalight.co",
+    "cimatn": "https://www.cimatn.com",
+    "cinemana": "https://cinemana.shabakaty.cc",
+    "dima-toon": "https://www.dima-toon.com",
+    "egydead": "https://egydead.life",
+    "elif": "https://n.elif.news",
+    "eseek": "https://qeseh.net",
+    "faselhd": "https://web11118x.faselhdx.life",
+    "krmzy": "https://krmzi.org",
+    "larozatv": "https://laroza1.skin",
+    "lodynet": "https://lodynet.watch",
+    "mycima": "https://mycima.recipes",
+    "oscartv": "https://ostv-11-11.xyz",
+    "replaymatch": "https://fullmatchshows.com",
+    "shahid4u": "https://shahheed4u.co",
+    "shahidwbas": "https://w30.shahidwbas.tv",
+    "syria-live": "https://getkoora.quest",
+    "topcinema": "https://web8.topcinema.cam",
+    "tuktukcima": "https://tuktukhd.com",
+    "tuniflexblog": "https://ttunflix.blogspot.com",
+    "tuniflix": "https://tuniflix.site",
+    "tvgarden": "https://famelack.com",
+    "viu": "https://www.viu.com",
+    "vodu": "https://movie.vodu.me",
+    "wecima": "https://wecima.lifestyle",
+    "witanime": "https://witanime.site",
+    "yacintv": "https://def11.ycnapi.com/api",
+    "youtube": "https://www.youtube.com"
+  },
+  "ktFiles": {
+    "3isk/src/main/kotlin/com/eshk/eishk.kt": "9b0906740d5256ad845e36039635da7aec7f7afb",
+    "3isk/src/main/kotlin/com/eshk/eishkPlugin.kt": "859e3ca3d223196a7d86d283ea9090ebdb728afd",
+    "5TV/src/main/kotlin/com/tv/5tv.kt": "a75ce656f0f8d4ef8c685c6e36f9498c15b12600",
+    "5TV/src/main/kotlin/com/tv/5tvPlugin.kt": "fdb9347c851e8bccfcd0e28d978523f95f285c54",
+    "Aflaam/src/main/kotlin/com/aflaam/aflaam.kt": "5c6fc9e2c138081b5abc51bcfcd16f72fb3e1e47",
+    "Aflaam/src/main/kotlin/com/aflaam/aflaamPlugin.kt": "d42586365845eeb36c3c34c85ff37d343e54414c",
+    "Aia2tv 2/src/main/kotlin/com/asia2tv/Asia2tv.kt": "c1f0d750d0c6bcf55361d44f2009fe9992db61cb",
+    "Aia2tv 2/src/main/kotlin/com/asia2tv/Asia2tvPlugin.kt": "6451f44d06b3402a5f6f7a8a9494310d0b196e24",
+    "Akwam/src/main/kotlin/com/akwam/Akwam.kt": "31f562d5478ede23acba4339829fd4e9cfcfba9e",
+    "Akwam/src/main/kotlin/com/akwam/AkwamPlugin.kt": "fded072c64793292e191afb24756ccc5c7cfbbf6",
+    "Alooytv/src/main/kotlin/com/alooy/alooy.kt": "65ff4245c166c6d6192d5ea97146acf480d38ddf",
+    "Alooytv/src/main/kotlin/com/alooy/alooyPlugin.kt": "2ee470fde102bd156a6e7da5fd4529f5dbd71930",
+    "Anim3rb/src/main/kotlin/com/anim3rb/CloudflareSolver.kt": "3cfc2e8cfab018b28cd8a4e4dfc6a7b8cfce8ec1",
+    "Anim3rb/src/main/kotlin/com/anim3rb/anim3rbPlugin.kt": "1d13174cafd7071327901eadd5a535351bab45ca",
+    "Anim3rb/src/main/kotlin/com/anim3rb/anim3rbProvider.kt": "048584d3727725fba335cd39cc08fe42a93007ea",
+    "Anime-Phoenix/src/main/kotlin/com/phoenix/CloudflareSolver.kt": "63f1464c48ae576e60597abba3d8421c106296d8",
+    "Anime-Phoenix/src/main/kotlin/com/phoenix/Phoenix.kt": "2772cf9597252d167368024a603713257f05836c",
+    "Anime-Phoenix/src/main/kotlin/com/phoenix/PhoenixPlugin.kt": "979a1eeccbb3a61bb60da3a552c59b60a94af72f",
+    "Anime4up/src/main/kotlin/com/anime4up/CloudflareSolver.kt": "94c638b9dae946602df3db9cf342c10041f8e2cd",
+    "Anime4up/src/main/kotlin/com/anime4up/UniversalExtractor.kt": "18d0541e4247010e8e111bc6d379bd0cc5231df1",
+    "Anime4up/src/main/kotlin/com/anime4up/anime4up.kt": "d2d916cacfd8556a636c1c59828e9ec536e7819d",
+    "Anime4up/src/main/kotlin/com/anime4up/anime4upPlugin.kt": "2457e0b8f37000844fea140d9d3069a96d840a01",
+    "Anime4up/src/main/kotlin/com/anime4up/megaextractor.kt": "adf4ad88ee125c01b18ebcc69b3c6d72e4d3fef3",
+    "AnimeRift/src/main/kotlin/com/animerift/animerift.kt": "620023806890b5d41cb333818443a924b0d62cfd",
+    "AnimeRift/src/main/kotlin/com/animerift/animeriftPlugin.kt": "e4361f507dce9ef43eb74a2fcf7c89c44f42405f",
+    "Animerco/src/main/kotlin/com/animerco/Animerco.kt": "c511891301d84d5fb3ddc59b8e6374855ca590bd",
+    "Animerco/src/main/kotlin/com/animerco/AnimercoPlugin.kt": "34900f4bd9684433869a92be83191a257c5bdf36",
+    "Animerco/src/main/kotlin/com/animerco/ExternalEarnVidsExtractor.kt": "fe77723000cf5cbd4194112c7e7c67ceb5ca4a27",
+    "Animerco/src/main/kotlin/com/animerco/MailruExtractor.kt": "c93bcf744e2a0617f71883b896884d49ab8bd0bd",
+    "Animerco/src/main/kotlin/com/animerco/VideaExtractor.kt": "a5e60b9f25aabfac140d60da4dd0bd32c8fb9cc3",
+    "Animewitcher/src/main/kotlin/com/animewitcher/animewitcher.kt": "a552e2bffd1a811f23e6dcc21a11e351e1e01d63",
+    "Animewitcher/src/main/kotlin/com/animewitcher/animewitcherPlugin.kt": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+    "Bristege/src/main/kotlin/com/bristeg/bristegPlugin.kt": "1ad27cbb4bee1740fd8ef741a987d5e060c6ea8a",
+    "Bristege/src/main/kotlin/com/bristeg/bristegProvider.kt": "e8f0ed73187fffa6649fdb58c7d452335985262b",
+    "Carateen/src/main/kotlin/com/carateen/CarateenPlugin.kt": "d24abfb1adfbd5d00b653ce13a5ecdd103f94096",
+    "Carateen/src/main/kotlin/com/carateen/CarateenProvider.kt": "745daa0a9a8a303b3fea8d05ec4078a144d491e4",
+    "Cee/src/main/kotlin/com/cee/Cee.kt": "5d01b5fc06bb7c4ea33b30583c0e0522a1eee81c",
+    "Cee/src/main/kotlin/com/cee/CeePlugin.kt": "75faf1202e93b5e1bda877107bfd7be9d39c5c34",
+    "CimaClub/src/main/kotlin/com/cimaclub/CimaClubPlugin.kt": "b70d41b2efae29ed53dac26800b5ea679ffa8723",
+    "CimaClub/src/main/kotlin/com/cimaclub/CimaClubProvider.kt": "6e07096524338316a099589e84ef620507f33aa5",
+    "Cimalight/src/main/kotlin/com/cimalight/CloudflareSolver.kt": "21b8145c7ba5e7a66606d0b668ab9f9cde3ba1b7",
+    "Cimalight/src/main/kotlin/com/cimalight/Extractor.kt": "286f9d62a941187105f8085bd3201d32c331704e",
+    "Cimalight/src/main/kotlin/com/cimalight/cimalight.kt": "9e5e51811a74a690510e3193939bf3328a083d55",
+    "Cimalight/src/main/kotlin/com/cimalight/cimalightPlugin.kt": "3c9e266b465056c0c00792c7e5d032c401f86ffe",
+    "Cimatn/src/main/kotlin/com/cimatn/cimatn.kt": "a841105639933af6b7c08fbca7ffe9686d694d9d",
+    "Cimatn/src/main/kotlin/com/cimatn/cimatnPlugin.kt": "ce28651250f5b3b665b55cc8986313242661e1bd",
+    "Egy/src/main/kotlin/com/egy/egy.kt": "397f5c50234610b7a4aab1913b2508fb8f3de852",
+    "Egy/src/main/kotlin/com/egy/egyPlugin.kt": "bc7e48455500d29f6d606033397cea84604e4deb",
+    "Egydead/src/main/kotlin/com/egydead/CloudflareSolver.kt": "2c7b6e78bb01eded488d8474024cb1ad7e990cbf",
+    "Egydead/src/main/kotlin/com/egydead/UniversalExtractor.kt": "6805fdc924d08e40c6e6f18f3a5c66ff5e4d560f",
+    "Egydead/src/main/kotlin/com/egydead/egydeadPlugin.kt": "43dfd31c00ba2007e443a4c1b4d646453f2781b2",
+    "Egydead/src/main/kotlin/com/egydead/egydeadProvider.kt": "9706526f8f56f27305b65484b04b31b69aaae5b9",
+    "Elif/src/main/kotlin/com/elif/CloudflareSolver.kt": "78f20c0c5de2ed35120d8b1d88b03d751f0527fe",
+    "Elif/src/main/kotlin/com/elif/elif.kt": "25c58e4cd69df8d7bac00af23ca5c0fc786062f0",
+    "Elif/src/main/kotlin/com/elif/elifplugin.kt": "222738286d11d9469750bc466ff33ea8fc12a7ab",
+    "Faselhd/src/main/kotlin/com/faselhd/CloudflareSolver.kt": "b325fbf30523dcaec3631f8a39c8bccc56ce9610",
+    "Faselhd/src/main/kotlin/com/faselhd/Faselhd.kt": "1b83afcf5ce3ebded3b5b7cce251491647f57470",
+    "Faselhd/src/main/kotlin/com/faselhd/FaselhdPlugin.kt": "ef263c18ab7d2bc00bf6953925147c15c8322160",
+    "Krmzy/src/main/kotlin/com/krmzy/krmzy.kt": "7c2a44486adb7a6c5847277b25ca3a5c8c2e6ac4",
+    "Krmzy/src/main/kotlin/com/krmzy/krmzyPlugin.kt": "de68e37fbdfb1f4cae06c842c48a89083e25e341",
+    "LarozaTv/src/main/kotlin/com/larozatv/LarozaTvPlugin.kt": "9742a948184868dc0fba925ce87a6bcf931b7bec",
+    "LarozaTv/src/main/kotlin/com/larozatv/LarozaTvProvider.kt": "7e9a5278ea740da3dc4047815b7389f29dce92ce",
+    "LarozaTv/src/main/kotlin/com/larozatv/UniversalExtractor.kt": "df4edc3b2e76995b18f42c46f1d5d22f34f98405",
+    "Lodynet/src/main/kotlin/com/lody/ExternalEarnVidsExtractor.kt": "fed7ee2fa1a65a44505606557ccedcfb03112024",
+    "Lodynet/src/main/kotlin/com/lody/lody.kt": "12d9957eec287cb654426f9d30c425d8ae8149cd",
+    "Lodynet/src/main/kotlin/com/lody/lodyPlugin.kt": "656503d4282b27a69c751901ce45925a20a677f8",
+    "MyCimaProvider/src/main/kotlin/com/mycima/Extractor.kt": "05d4392caf9c72de76ada0b6a87cd2f1fd2335d1",
+    "MyCimaProvider/src/main/kotlin/com/mycima/MyCimaPlugin.kt": "23d06ff06e1b15696c44d04a7c21eedd25b13ca2",
+    "MyCimaProvider/src/main/kotlin/com/mycima/MyCimaProvider.kt": "c8c66d334e628a9e92b5d99fbcfafb9274dceaa6",
+    "OscarTv/src/main/kotlin/com/oscartv/OscarTvPlugin.kt": "b90932ee35e66ce24616cadac1abf6a79dbdf150",
+    "OscarTv/src/main/kotlin/com/oscartv/OscarTvProvider.kt": "968be94b0c5dd96cdf6b00cf1a38b412a329c559",
+    "Replaymatch/src/main/kotlin/com/replaymatch/ExternalEarnVidsExtractor.kt": "adde35e29afd7371b216a95668e02faf58629516",
+    "Replaymatch/src/main/kotlin/com/replaymatch/Replaymatch.kt": "c3943c36e82c265833a13b740b7164bed26a088b",
+    "Replaymatch/src/main/kotlin/com/replaymatch/ReplaymatchProvider.kt": "0d9f4317550769b99b51c98ba0bcc60b1cd1b610",
+    "Replaymatch/src/main/kotlin/com/replaymatch/ReplaymatchSettings.kt": "f031e3a4ef6e0572ed10826fcf87539625131066",
+    "Shahid4u/src/main/kotlin/com/shahid4u/Shahid4u.kt": "613a9519d200b0bd5ff0eb67e2537c1512a39cc1",
+    "Shahid4u/src/main/kotlin/com/shahid4u/Shahid4uProvider.kt": "e42542a5a9f410d7d497438f76045003cb2a031c",
+    "Shahid4u/src/main/kotlin/com/shahid4u/UniversalExtractor.kt": "21744ee8a9babfb39c5a08338bf610ec4a9cdc20",
+    "Shahidwbas/src/main/kotlin/com/shahidwbas/shahidwbas.kt": "2c91bd2d143f001a489439e6a50e190166521dc0",
+    "Shahidwbas/src/main/kotlin/com/shahidwbas/shahidwbasPlugin.kt": "bf175e46ed3543fde7df91ed5846e0b529922409",
+    "Syria-live/src/main/kotlin/com/syria/syria.kt": "d78f5449f91ef6cb7ff99b833cca939b871db2bb",
+    "Syria-live/src/main/kotlin/com/syria/syriaPlugin.kt": "c9579579524167d2fa9c961100c6b16a2dbd7f65",
+    "TVgarden/src/main/kotlin/com/tvgarden/tvgarden.kt": "00993173653da26c02dfddb23a8cdde39cf218ea",
+    "TVgarden/src/main/kotlin/com/tvgarden/tvgardenPlugin.kt": "24d1b03c73ca2e43668415e9ca97e36e1c8501d9",
+    "Topcinema/src/main/kotlin/com/topcinema/topcinemaPlugin.kt": "54f8fbc0a85942dc409aa47ce29ca83df15c79d7",
+    "Topcinema/src/main/kotlin/com/topcinema/topcinemaProvider.kt": "82e60f1cec710bc3f77227d84cf0ecf63ab1cd92",
+    "TukTukcima/src/main/kotlin/com/tuk/tuk.kt": "b6c47ddbe6adc4e64da487497018550ce86d18c6",
+    "TukTukcima/src/main/kotlin/com/tuk/tukPlugin.kt": "c15d9209879d6a72de1142a4c6adeb1cc2bb5a38",
+    "TukTukcima/src/main/kotlin/com/tuk/videoland.kt": "ffd71d6f117e02726820dc0c896e17b60bed620d",
+    "TuniflexBlog/src/main/kotlin/com/tun/tu.kt": "d8b2fda34d10c8cc75d6c7815fa977dfe8cf818e",
+    "TuniflexBlog/src/main/kotlin/com/tun/tunPlugin.kt": "8b37c14bfa587ffd7f1cb933914ab18f8b489b6d",
+    "Tuniflix/src/main/kotlin/com/tuniflix/tuniflix.kt": "eabb51d63d8b34c0389ef6a4b8d6a3eff94eb000",
+    "Tuniflix/src/main/kotlin/com/tuniflix/tuniflixPlugin.kt": "2c6fa8b0f60cfc3799892cf8ac83e19aa40052d5",
+    "Viu/src/main/kotlin/com/viu/viu.kt": "44d1f5aee61301de5afafdee23ab1ef9fd9ce364",
+    "Viu/src/main/kotlin/com/viu/viuPlugin.kt": "0950059a2e4b207322da2b83cf119916e335841e",
+    "Vodu/src/main/kotlin/com/vodu/vodu.kt": "f73ca937f93b35becfc7613aa503bbec5c127366",
+    "Vodu/src/main/kotlin/com/vodu/voduPlugin.kt": "8f5b0665d9ef02da2a849fc5eb8c1cbdea97ef49",
+    "Wecima/src/main/kotlin/com/wecima/Extractor.kt": "990eef830a17d36f6d25d46bc88eddb178208ef9",
+    "Wecima/src/main/kotlin/com/wecima/wecimaPlugin.kt": "206f3b36ed2d99e6ec3c64bf3cf7a5d2b638d9e9",
+    "Wecima/src/main/kotlin/com/wecima/wecimaProvider.kt": "a883f82ee49915bc53c127c6be5eb8961c0f3371",
+    "Witanime/src/main/kotlin/com/witanime/CloudflareSolver.kt": "fd7ae97f6259463d9f8125bb9b46a39e9d2ebf16",
+    "Witanime/src/main/kotlin/com/witanime/VideaExtractor.kt": "2257723275787956278542596578aa14bcc12b3a",
+    "Witanime/src/main/kotlin/com/witanime/WitAnimeMegaServer.kt": "27a2f1e45e8c7d24b779ad6680dbec37eeac8234",
+    "Witanime/src/main/kotlin/com/witanime/WitanimePlugin.kt": "3ed88182d205d4e1f6cd6de50c7c039b971c8c25",
+    "Witanime/src/main/kotlin/com/witanime/WitanimeProvider.kt": "5b1a4cd24aab80cfd53fd3e815649e1321678a5b",
+    "Yacintv/src/main/kotlin/com/yacin/yacin.kt": "0f15de2c35e5faaa3a26293c7f283e2e7109cf52",
+    "Yacintv/src/main/kotlin/com/yacin/yacinPlugin.kt": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+    "Youtube/src/main/kotlin/com/youtube/Lang.kt": "aae24d07f0b599697cc6acf7b060ff05bc3c2a08",
+    "Youtube/src/main/kotlin/com/youtube/SettingsFragment.kt": "06c7751adfdf07083e7f645b30d90eb438618429",
+    "Youtube/src/main/kotlin/com/youtube/Yextractor.kt": "71efb27a839b689bd017f227ece5211c826daba2",
+    "Youtube/src/main/kotlin/com/youtube/youtube.kt": "2c6f6a8040303fe504d424f8b9641239a21d50ed",
+    "Youtube/src/main/kotlin/com/youtube/youtubePlugin.kt": "cb62bd1b6769d2cc2a9133a7956d7e5f2a369849",
+    "cinemana/src/main/kotlin/com/cinemana/CinemanaProvider.kt": "9766e7ba63b7bfaf3a93d6c68e07bf51a93a297a",
+    "cinemana/src/main/kotlin/com/cinemana/CinemanaProviderPlugin.kt": "4163444dc5475deb7dd4f388f69934d42b95ccd0",
+    "cinemana/src/main/kotlin/com/cinemana/CinemanaSettings.kt": "c026c0ea2f6b615b65a0be0f1a9164f353224a0c",
+    "dima-toon/src/main/kotlin/com/dt/dt.kt": "84b8efe1237c7c415625a0c015dd863043813e1f",
+    "dima-toon/src/main/kotlin/com/dt/dtPlugin.kt": "aaa32a507b8780bcb810d29bd4fd5429905bbc49",
+    "eseek/src/main/kotlin/com/eseek/eseek.kt": "b6b9c29c6fc75f5250b825bb22dfe2e9ca1f7f52",
+    "eseek/src/main/kotlin/com/eseek/eseekPlugin.kt": "b990410be35d15e18f619a296535d28d470b0ff4"
+  },
+  "checkedAt": "2026-12-06T22:47:34.029Z"
+}

@@ -1,0 +1,65 @@
+name: Upstream 3rabi sync
+
+on:
+  schedule:
+    # Every day at 03:17 UTC.
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: upstream-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Check the original CloudStream repository
+        id: check
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node .github/scripts/sync-upstream.js
+
+      - name: Commit state and automatic updates
+        if: steps.check.outputs.commit == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .github/upstream-state.json manifest.json README.md providers
+          if git diff --cached --quiet; then
+            echo "No tracked changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: sync upstream 3rabi metadata [skip ci]"
+          git push
+
+      - name: Open or update the sync issue
+        if: steps.check.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh label create upstream-sync \
+            --color FBCA04 \
+            --description "Changes detected in Abodabodd/re-3arabi" || true
+
+          NUM=$(gh issue list --label upstream-sync --state open --limit 1 --json number --jq '.[0].number')
+          if [ -n "$NUM" ] && [ "$NUM" != "null" ]; then
+            gh issue comment "$NUM" --body-file .github/upstream-report.md
+          else
+            gh issue create \
+              --title "Upstream 3rabi update detected" \
+              --body-file .github/upstream-report.md \
+              --label upstream-sync
+          fi
