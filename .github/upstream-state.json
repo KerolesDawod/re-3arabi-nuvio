@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "upstream": {
-    "mainSha": "e3149e0245c1533f0f714083a45345b28fb74220",
-    "buildsSha": "4fc97b5f69f747d276a3ed756c0f77ed9eca8956",
+    "mainSha": "5872b36bd77856645c17236dacab205550fdccf1",
+    "buildsSha": "1dd4060b5d878743040c4c5c71fbee9112410bd9",
     "pluginsUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/plugins.json"
   },
   "plugins": {
@@ -301,10 +301,10 @@
       "iconUrl": "https://raw.githubusercontent.com/Abodabodd/Oldarabrepo/refs/heads/main/img/IMG_%D9%A2%D9%A0%D9%A2%D9%A5%D9%A1%D9%A2%D9%A0%D9%A6_%D9%A1%D9%A7%D9%A2%D9%A6%D9%A1%D9%A6.jpg"
     },
     "cinemana": {
-      "version": 5,
+      "version": 7,
       "status": 1,
       "name": "Shabakaty Cinemana (🇮🇶)",
-      "fileHash": "sha256-7962d550ffc410155c9c67ff79b7682ae1a3dcb50a627a8b739f99f142def7b2",
+      "fileHash": "sha256-c3b37258990e4e349bb7d7bb1883d3ff4b0fafca29c66f45a7fb272ab41c29ed",
       "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZlAGH56cEnNEL93W3QqZWpUe8XR8i90olTA&s"
     },
     "dima-toon": {
@@ -481,7 +481,7 @@
     "Youtube/src/main/kotlin/com/youtube/Yextractor.kt": "71efb27a839b689bd017f227ece5211c826daba2",
     "Youtube/src/main/kotlin/com/youtube/youtube.kt": "2c6f6a8040303fe504d424f8b9641239a21d50ed",
     "Youtube/src/main/kotlin/com/youtube/youtubePlugin.kt": "cb62bd1b6769d2cc2a9133a7956d7e5f2a369849",
-    "cinemana/src/main/kotlin/com/cinemana/CinemanaProvider.kt": "9766e7ba63b7bfaf3a93d6c68e07bf51a93a297a",
+    "cinemana/src/main/kotlin/com/cinemana/CinemanaProvider.kt": "c7efd37fe5e795cd4668590fe9fff2a4fce63d35",
     "cinemana/src/main/kotlin/com/cinemana/CinemanaProviderPlugin.kt": "4163444dc5475deb7dd4f388f69934d42b95ccd0",
     "cinemana/src/main/kotlin/com/cinemana/CinemanaSettings.kt": "c026c0ea2f6b615b65a0be0f1a9164f353224a0c",
     "dima-toon/src/main/kotlin/com/dt/dt.kt": "84b8efe1237c7c415625a0c015dd863043813e1f",
@@ -489,5 +489,5 @@
     "eseek/src/main/kotlin/com/eseek/eseek.kt": "b6b9c29c6fc75f5250b825bb22dfe2e9ca1f7f52",
     "eseek/src/main/kotlin/com/eseek/eseekPlugin.kt": "b990410be35d15e18f619a296535d28d470b0ff4"
   },
-  "checkedAt": "2026-12-06T22:47:34.029Z"
+  "checkedAt": "2026-12-11T19:48:33.366Z"
 }
