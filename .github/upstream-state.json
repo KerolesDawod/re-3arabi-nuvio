@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "upstream": {
-    "mainSha": "5872b36bd77856645c17236dacab205550fdccf1",
-    "buildsSha": "1dd4060b5d878743040c4c5c71fbee9112410bd9",
+    "mainSha": "92de434138d8fe33c82f4b157fecc92ae1f7af09",
+    "buildsSha": "fcab91aa691ccb4e03547844f5734b7191303581",
     "pluginsUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/plugins.json"
   },
   "plugins": {
@@ -14,10 +14,10 @@
       "iconUrl": "https://3esk.onl/wp-content/uploads/2021/01/3isk-logo.png"
     },
     "5TV": {
-      "version": 3,
+      "version": 4,
       "status": 1,
       "name": "5TV",
-      "fileHash": "sha256-c6a3061cac406cc259c82996c07bcff9a8737e73228437832a67b799eb26009b",
+      "fileHash": "sha256-f995405fd4dbdaac21b9d0eb0059dc3af2d9f1064b35d502ee330182126eae7d",
       "iconUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/main/5TV/icon.png"
     },
     "Aflaam": {
@@ -371,8 +371,9 @@
   "ktFiles": {
     "3isk/src/main/kotlin/com/eshk/eishk.kt": "9b0906740d5256ad845e36039635da7aec7f7afb",
     "3isk/src/main/kotlin/com/eshk/eishkPlugin.kt": "859e3ca3d223196a7d86d283ea9090ebdb728afd",
-    "5TV/src/main/kotlin/com/tv/5tv.kt": "a75ce656f0f8d4ef8c685c6e36f9498c15b12600",
-    "5TV/src/main/kotlin/com/tv/5tvPlugin.kt": "fdb9347c851e8bccfcd0e28d978523f95f285c54",
+    "5TV/src/main/kotlin/com/tv/5tv.kt": "23df5aa2f9ac8e725a1567bed20e79f61bc5c459",
+    "5TV/src/main/kotlin/com/tv/5tvPlugin.kt": "18f85f21c02bf4ea0fb906e26f11587057bcdcef",
+    "5TV/src/main/kotlin/com/tv/Solve.kt": "74ac8f05be4dcbede60210938ed7c0fd7a28d4b4",
     "Aflaam/src/main/kotlin/com/aflaam/aflaam.kt": "5c6fc9e2c138081b5abc51bcfcd16f72fb3e1e47",
     "Aflaam/src/main/kotlin/com/aflaam/aflaamPlugin.kt": "d42586365845eeb36c3c34c85ff37d343e54414c",
     "Aia2tv 2/src/main/kotlin/com/asia2tv/Asia2tv.kt": "c1f0d750d0c6bcf55361d44f2009fe9992db61cb",
@@ -489,5 +490,5 @@
     "eseek/src/main/kotlin/com/eseek/eseek.kt": "b6b9c29c6fc75f5250b825bb22dfe2e9ca1f7f52",
     "eseek/src/main/kotlin/com/eseek/eseekPlugin.kt": "b990410be35d15e18f619a296535d28d470b0ff4"
   },
-  "checkedAt": "2026-12-11T19:48:33.366Z"
+  "checkedAt": "2026-12-12T18:30:42.671Z"
 }
